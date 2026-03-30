@@ -392,3 +392,226 @@ export const siteConfig: SiteConfig = {
   description: "上海龙研贸易有限公司是一家专业的电子元器件分销商，总部位于上海。我们专注于集成电路（芯片）与连接器领域，致力于为全球工业控制、汽车电子、通信及消费电子客户提供高品质元件、稳定供应链与一站式技术解决方案，成为您值得信赖的长期合作伙伴。",
   language: "zh-CN",
 };
+
+// IC 图片展示配置
+export interface ICImageConfig {
+  id: string;
+  title: string;
+  description: string;
+  url: string;
+  category: string;
+  brand: string;
+  dimensions: string;
+  pinCount: number;
+}
+
+export interface ICImagesConfig {
+  heroImage: string;
+  images: ICImageConfig[];
+}
+
+export const icImagesConfig: ICImagesConfig = {
+  heroImage: "images/hero_face.jpg",
+  images: [
+    {
+      id: "ic_001",
+      title: "高性能微控制器",
+      description: "ARM Cortex-M7核心，工作频率高达480MHz，适用于工业控制和汽车应用",
+      url: "images/mcu_chip.jpg",
+      category: "MCU",
+      brand: "NXP",
+      dimensions: "7x7mm",
+      pinCount: 64
+    },
+    {
+      id: "ic_002",
+      title: "汽车级CAN收发器",
+      description: "符合ISO11898-2标准，适用于汽车电子应用，支持高速通信",
+      url: "images/can_transceiver.jpg",
+      category: "接口芯片",
+      brand: "TI",
+      dimensions: "4x5mm",
+      pinCount: 8
+    },
+    {
+      id: "ic_003",
+      title: "高速DDR4内存",
+      description: "3200MHz频率，16GB容量，适用于服务器和高性能计算",
+      url: "images/ddr4_memory.jpg",
+      category: "存储芯片",
+      brand: "镁光",
+      dimensions: "30x78mm",
+      pinCount: 288
+    },
+    {
+      id: "ic_004",
+      title: "电源管理IC",
+      description: "高效率DC-DC转换器，支持宽电压输入范围，适用于电池供电设备",
+      url: "images/power_ic.jpg",
+      category: "电源管理",
+      brand: "ADI",
+      dimensions: "5x5mm",
+      pinCount: 16
+    },
+    {
+      id: "ic_005",
+      title: "高速ADC芯片",
+      description: "16位精度，采样率高达1GHz，适用于精密测量和医疗设备",
+      url: "images/adc_chip.jpg",
+      category: "模拟芯片",
+      brand: "ADI",
+      dimensions: "6x6mm",
+      pinCount: 32
+    },
+    {
+      id: "ic_006",
+      title: "FPGA芯片",
+      description: "高性能可编程逻辑器件，适用于通信和图像处理系统",
+      url: "images/fpga_chip.jpg",
+      category: "逻辑芯片",
+      brand: "Intel",
+      dimensions: "10x10mm",
+      pinCount: 144
+    },
+    {
+      id: "ic_007",
+      title: "无线通信IC",
+      description: "支持Wi-Fi 6和蓝牙5.2，适用于物联网设备和智能家居",
+      url: "images/wifi_chip.jpg",
+      category: "通信芯片",
+      brand: "Qualcomm",
+      dimensions: "3x3mm",
+      pinCount: 24
+    },
+    {
+      id: "ic_008",
+      title: "传感器IC",
+      description: "高精度温度传感器，适用于工业监控和环境控制系统",
+      url: "images/sensor_chip.jpg",
+      category: "传感器",
+      brand: "ST",
+      dimensions: "2x2mm",
+      pinCount: 8
+    },
+    {
+      id: "ic_009",
+      title: "音频处理IC",
+      description: "高品质音频解码器，支持多种音频格式和高解析度音频",
+      url: "images/audio_chip.jpg",
+      category: "音频芯片",
+      brand: "Cirrus Logic",
+      dimensions: "4x4mm",
+      pinCount: 28
+    },
+    {
+      id: "ic_010",
+      title: "图像处理IC",
+      description: "高性能图像处理器，适用于摄像头、视觉系统和AI应用",
+      url: "images/image_processor.jpg",
+      category: "图像处理",
+      brand: "NVIDIA",
+      dimensions: "8x8mm",
+      pinCount: 64
+    },
+    {
+      id: "ic_011",
+      title: "安全加密IC",
+      description: "硬件安全模块，支持多种加密算法，适用于身份认证和数据保护",
+      url: "images/security_chip.jpg",
+      category: "安全芯片",
+      brand: "Infineon",
+      dimensions: "5x5mm",
+      pinCount: 32
+    },
+    {
+      id: "ic_012",
+      title: "汽车MCU",
+      description: "符合AEC-Q100标准，适用于汽车电子控制系统和ADAS",
+      url: "images/automotive_mcu.jpg",
+      category: "汽车芯片",
+      brand: "Infineon",
+      dimensions: "6x6mm",
+      pinCount: 48
+    },
+    {
+      id: "ic_013",
+      title: "工业PLC芯片",
+      description: "工业级可编程控制器芯片，适用于自动化控制和智能制造",
+      url: "images/plc_chip.jpg",
+      category: "工业控制",
+      brand: "Siemens",
+      dimensions: "9x9mm",
+      pinCount: 80
+    },
+    {
+      id: "ic_014",
+      title: "医疗设备IC",
+      description: "医疗级芯片，适用于生命体征监测设备和医疗诊断系统",
+      url: "images/medical_chip.jpg",
+      category: "医疗芯片",
+      brand: "Medtronic",
+      dimensions: "3x3mm",
+      pinCount: 16
+    },
+    {
+      id: "ic_015",
+      title: "物联网MCU",
+      description: "低功耗MCU，适用于物联网边缘设备和无线传感器网络",
+      url: "images/iot_mcu.jpg",
+      category: "物联网",
+      brand: "ST",
+      dimensions: "4x4mm",
+      pinCount: 32
+    },
+    {
+      id: "ic_016",
+      title: "AI加速芯片",
+      description: "神经网络处理器，适用于AI推理、训练和边缘计算应用",
+      url: "images/ai_chip.jpg",
+      category: "AI芯片",
+      brand: "AMD",
+      dimensions: "12x12mm",
+      pinCount: 128
+    },
+    {
+      id: "ic_017",
+      title: "射频IC",
+      description: "高性能射频收发器，适用于5G通信和卫星通信系统",
+      url: "images/rf_chip.jpg",
+      category: "射频芯片",
+      brand: "Qualcomm",
+      dimensions: "5x5mm",
+      pinCount: 40
+    },
+    {
+      id: "ic_018",
+      title: "时钟芯片",
+      description: "高精度时钟发生器，适用于通信、计算和定时同步系统",
+      url: "images/clock_chip.jpg",
+      category: "时钟芯片",
+      brand: "TI",
+      dimensions: "3x3mm",
+      pinCount: 8
+    },
+    {
+      id: "ic_019",
+      title: "接口转换IC",
+      description: "支持多种接口转换，适用于系统集成和设备兼容性解决方案",
+      url: "images/interface_chip.jpg",
+      category: "接口芯片",
+      brand: "NXP",
+      dimensions: "4x4mm",
+      pinCount: 24
+    },
+    {
+      id: "ic_020",
+      title: "存储控制器",
+      description: "高性能存储控制器，适用于SSD、RAID和内存管理系统",
+      url: "images/storage_controller.jpg",
+      category: "存储控制",
+      brand: "Marvell",
+      dimensions: "8x8mm",
+      pinCount: 64
+    }
+  ]
+};

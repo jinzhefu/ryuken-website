@@ -15,7 +15,9 @@ import {
   searchConfig,
   brandsSectionConfig,
   companyProfileConfig,
+  icImagesConfig,
 } from './config';
+import ICImageGallery from './components/ICImageGallery';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -1939,6 +1941,7 @@ function App() {
         <SearchSection />
         <BrandsSection />
         <ProductSpotlightSection />
+        <ICImageGallery />
         <QualityAssuranceSection />
         <TextureSection />
         <ShadeRangeSection />
